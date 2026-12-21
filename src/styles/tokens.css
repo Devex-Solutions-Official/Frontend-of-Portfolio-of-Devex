@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+
+  /* Palette (sampled from client/public logo SVGs) */
+  --bg: #ffffff;
+  --bg-soft: #eef4fc;
+  --text: #0a1324;
+  --text-muted: #152c4e;
+  --accent: #005ce6;
+  --accent-hover: #0044a8;
+  --border: #c9d7eb;
+
+  /* Layout & Spacing */
+  --container-max: 1120px;
+  --nav-container-max: 1400px;
+  --header-height: 64px;
+  --space-section-sm: 64px;
+  --space-section-lg: 96px;
+
+  /* Radii */
+  --radius-button: 8px;
+  --radius-card: 12px;
+}

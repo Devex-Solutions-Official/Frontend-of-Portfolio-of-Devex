@@ -1,0 +1,56 @@
+User-agent: *
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Facebot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: LinkedInBot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: WhatsApp
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Discordbot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+User-agent: Slackbot
+Allow: /
+Disallow: /fazi-admin
+Disallow: /api/
+
+Sitemap: https://devexsolutions.tech/sitemap.xml

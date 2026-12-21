@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect id="badge-bg" x="16" y="16" width="480" height="480" rx="96" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="12"/>
+  <g transform="translate(126, 52) scale(0.65)">
+    
+    <g id="dx-monogram">
+      <!-- D Left Vertical Pillar (Bright Blue) -->
+      <polygon id="d-left-pillar" points="0,0 84,84 84,376 0,460" fill="#006BFF"/>
+      
+      <!-- D Top Horizontal Bar -->
+      <polygon id="d-top-bar" points="0,0 116,0 152,84 84,84" fill="#0055CC"/>
+      <polygon id="d-top-shadow" points="104,0 116,0 152,84 138,84" fill="#003E99"/>
+
+      <!-- D Bottom Horizontal Bar -->
+      <polygon id="d-bottom-bar" points="0,460 84,376 152,376 116,460" fill="#0055CC"/>
+      <polygon id="d-bottom-shadow" points="138,376 152,376 116,460 104,460" fill="#003E99"/>
+
+      <!-- Dark Navy X Top-Right Arm -->
+      <polygon id="x-top-right" points="320,0 398,0 398,74 298,230 252,158" fill="#0A1324"/>
+
+      <!-- Dark Navy X Bottom-Right Arm -->
+      <polygon id="x-bottom-right" points="298,230 398,386 398,460 320,460 252,302" fill="#0A1324"/>
+
+      <!-- Lower Diagonal Blue Ribbon (Going down-left) -->
+      <polygon id="d-lower-diagonal" points="206,230 298,230 202,460 114,460" fill="#0054C8"/>
+      <!-- Fold shadow right under the center crease -->
+      <polygon id="d-center-crease-shadow" points="206,230 298,230 288,254 196,254" fill="#003B94"/>
+
+      <!-- Upper Diagonal Bright Blue Ribbon (Overlapping on top, going down-right) -->
+      <polygon id="d-upper-diagonal" points="114,0 202,0 298,230 206,230" fill="#0077FF"/>
+    </g>
+    
+  </g>
+  <text id="favicon-text" x="256" y="442" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="82" font-weight="900" letter-spacing="5" fill="#0A1324">DEVEX</text>
+</svg>

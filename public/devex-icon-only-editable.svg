@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" width="420" height="380">
+  <g id="DX_Monogram_Only">
+    <!-- Dark Navy X Back Arms (Right Side) -->
+    <polygon id="X_Top_Right_Arm" points="315,20 395,20 296,190 246,138" fill="#0A1324"/>
+    <polygon id="X_Bottom_Right_Arm" points="296,190 395,360 315,360 246,242" fill="#0A1324"/>
+
+    <!-- Left Vertical Pillar of D -->
+    <polygon id="D_Left_Pillar" points="25,20 92,85 92,295 25,360" fill="#006BFF"/>
+
+    <!-- Top Horizontal Bar of D -->
+    <polygon id="D_Top_Bar_Left" points="25,20 132,20 156,85 92,85" fill="#0055CC"/>
+    <polygon id="D_Top_Fold_Shadow" points="132,20 148,20 172,85 156,85" fill="#0044A8"/>
+
+    <!-- Bottom Horizontal Bar of D -->
+    <polygon id="D_Bottom_Bar_Left" points="92,295 156,295 132,360 25,360" fill="#0055CC"/>
+    <polygon id="D_Bottom_Fold_Shadow" points="156,295 172,295 148,360 132,360" fill="#0044A8"/>
+
+    <!-- Lower Diagonal Blue Ribbon (Going UP-RIGHT from bottom of D to center vertex) -->
+    <polygon id="D_Lower_Diagonal" points="132,360 212,360 296,190 222,190" fill="#005CE6"/>
+    <!-- Crease shadow under center fold -->
+    <polygon id="Center_Crease_Shadow" points="222,190 296,190 282,218 208,218" fill="#0047B3"/>
+
+    <!-- Upper Diagonal Blue Ribbon (Going DOWN-RIGHT from top of D over the lower ribbon to center vertex) -->
+    <polygon id="D_Upper_Diagonal" points="132,20 212,20 296,190 222,190" fill="#0077FF"/>
+  </g>
+</svg>

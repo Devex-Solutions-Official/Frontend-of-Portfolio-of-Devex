@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="512" height="512">
+  <g id="DX-Monogram" transform="translate(5, 15)">
+    <polygon id="X-Top-Right" points="164,10 198,10 156,74 138,48" fill="#0A1324"/>
+    <polygon id="X-Bottom-Right" points="156,74 198,138 198,180 164,180 138,118" fill="#0A1324"/>
+    <polygon id="D-Left-Bar" points="12,10 48,10 48,144 12,180" fill="#006BFF"/>
+    <polygon id="D-Top-Bevel" points="12,10 66,10 82,46 48,46" fill="#005CE6"/>
+    <polygon id="D-Top-Inner-Shadow" points="48,10 66,10 82,46 48,46" fill="#004BB5"/>
+    <polygon id="D-Bottom-Bevel" points="12,180 48,144 82,144 66,180" fill="#0055CC"/>
+    <polygon id="D-Bottom-Inner-Shadow" points="48,144 82,144 66,180 48,180" fill="#0044A8"/>
+    <polygon id="D-Upper-Diagonal" points="66,10 104,10 156,95 116,95" fill="#0077FF"/>
+    <polygon id="D-Lower-Diagonal" points="116,95 156,95 104,180 66,180" fill="#0055CC"/>
+    <polygon id="D-Center-Crease" points="116,95 156,95 147,110 107,110" fill="#0044A8"/>
+  </g>
+</svg>
