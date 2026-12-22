@@ -189,7 +189,9 @@ export function useDocumentTitle(title, options = {}) {
   useEffect(() => {
     document.title = title;
 
-    const baseUrl = (import.meta.env.VITE_SITE_URL || '').replace(/\/+$/, '');
+    const baseUrl = typeof window !== 'undefined'
+      ? window.location.origin.replace(/\/+$/, '')
+      : (import.meta.env.VITE_SITE_URL || '').replace(/\/+$/, '');
     const normalizedPath = path.startsWith('/') ? path : `/${path}`;
     const fullUrl = baseUrl ? `${baseUrl}${normalizedPath}` : normalizedPath;
 
